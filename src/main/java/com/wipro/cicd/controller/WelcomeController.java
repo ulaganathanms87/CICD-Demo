@@ -11,6 +11,6 @@ public class WelcomeController
 	@GetMapping
 	public String welcome()
 	{
-		return "Welcome to CICD Project";
+		return "Welcome to CICD Project - msu";
 	}
 }
